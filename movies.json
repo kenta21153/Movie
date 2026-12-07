@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-11-30T07:31:03.369653",
-  "total": 1021,
+  "last_updated": "2026-12-07T07:25:55.612915",
+  "total": 1023,
   "movies": [
+    {
+      "filmarks_id": "128910",
+      "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+      "score": 5.0,
+      "tmdb_id": 1457866,
+      "title_en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH"
+    },
+    {
+      "filmarks_id": "126542",
+      "title": "ビリーと魔法のはじまり",
+      "score": 3.0,
+      "tmdb_id": 1538497,
+      "title_en": "Hexed"
+    },
     {
       "filmarks_id": "125018",
       "title": "SAKAMOTO DAYS",
